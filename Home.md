@@ -1,6 +1,6 @@
 
 
-AfyaMojaAPI
+# AfyaMojaAPI
 
 The AfyaMoja API is meant to allow the mobile application to connect to the SIL API through the staging platform that also stores USSD data.
 
@@ -11,7 +11,7 @@ Given that the API is connecting to the SIL API, there is a delay in the respons
 client
 POST
 
-registration
+### registration
 /registration
 
 To register enter the parameters requested in the json body, the id will be validated to ensure it is numeric phone_number will check for regex with the country code as Kenya gender will only allow male | female dob will be of the format Y-m-d and older than 18yrs
@@ -29,7 +29,7 @@ For testing purposes use the following pins demo:9814, live:1859
 
 POST
 
-login
+### login
 /login
 
 To log in, you are required to pass a kenyan phone_number with a pin that is 4 digits.
@@ -42,7 +42,7 @@ BODY raw
 
 POST
 
-reset_pin
+### reset_pin
 /reset_pin
 
 To reset you pin , you will be required to send your phone number and the id number of the user. This will be validated from the server side and an SMS sent to the number if the details match
@@ -55,7 +55,7 @@ BODY raw
 
 POST
 
-change_pin
+### change_pin
 /change_pin
 
 The validation for the pin confirms if the phone number and the id number are linked. The current and new pin must be between 3 and 5 digits.
@@ -70,7 +70,7 @@ BODY raw
 
 POST
 
-add_dependent
+### add_dependent
 /add_dependent
 
 For the dependent you are required to input their details which include first and last name (max 25 characters each), gender (male | female), relationship which is limited to child and spouse, date of birth in the format Y-m-d, msisdn which is the phone number for the spouse and id number of the spouse. The msisdn and id_number field is null unless the relationship is set to spouse.
@@ -88,7 +88,7 @@ BODY raw
 
 POST
 
-delete_dependent
+### delete_dependent
 /delete_dependent
 
 To remove a dependent enter the names as registered, if there is a typo the dependent will not be removed.
@@ -102,7 +102,7 @@ BODY raw
 
 POST
 
-dependents
+### dependents
 /dependents
 
 BODY raw
@@ -113,7 +113,7 @@ BODY raw
 
 POST
 
-last_visit
+### last_visit
 /last_visit
 
 BODY raw
@@ -124,7 +124,7 @@ BODY raw
 
 POST
 
-share_records
+### share_records
 /share_records
 
 The provider code will be given at the facility The scope can either be 1 : complete profile or 2 : last 5 visits
@@ -139,7 +139,7 @@ BODY raw
 
 POST
 
-full_history
+### full_history
 /full_history
 
 BODY raw
@@ -150,7 +150,7 @@ BODY raw
 
 POST
 
-patient_profile
+### patient_profile
 /patient_profile
 
 BODY raw
@@ -162,7 +162,7 @@ BODY raw
 
 POST
 
-forget_patient
+### forget_patient
 /forget_patient
 
 BODY raw
