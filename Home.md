@@ -21,8 +21,8 @@ For testing purposes use the following pins demo:9814, live:1859
 `{
      "first_name": "Ron",
      "last_name": "Otieno",
-     "id_number": "27845050",
-     "phonenumber": "+254724716028",
+     "id_number": "28845050",
+     "phonenumber": "+254723714029",
      "gender": "male",
     "dob": "1990-01-01"
 }`
@@ -36,8 +36,8 @@ To log in, you are required to pass a kenyan phone_number with a pin that is 4 d
 BODY raw
 
 `{
-    "phonenumber": "+254724716028",
-    "pin": 6525
+    "phonenumber": "+254723714029",
+    "pin": 6523
  }`
 
 POST
@@ -49,8 +49,8 @@ To reset you pin , you will be required to send your phone number and the id num
 BODY raw
 
 `{ 
-    "phonenumber": "+254724716028",
-    "id_number": 27845050`
+    "phonenumber": "+254723714029",
+    "id_number": 28845050`
 `}`
 
 POST
@@ -62,10 +62,10 @@ The validation for the pin confirms if the phone number and the id number are li
 BODY raw
 
 `{
-    "phonenumber": "+254724716028",
-    "id_number": 27585050,
+    "phonenumber": "+254723714029",
+    "id_number": 28845050,
     "current_pin": 3158,
-    "new_pin": 6525
+    "new_pin": 3242
  }`
 
 POST
@@ -80,7 +80,7 @@ BODY raw
 `{
     "first_name": "Sam",
     "last_name": "Onyango",
-    "phonenumber": "+254724716028",
+    "phonenumber": "+254723714029",
     "gender": "male",
     "dob": "2018-01-01",
     "relationship": "child"
@@ -108,7 +108,7 @@ POST
 BODY raw
 
 `{ 
-    "phonenumber": "+254724716028"
+    "phonenumber": "+254723714029"
  }`
 
 POST
@@ -119,7 +119,7 @@ POST
 BODY raw
 
 `{ 
-    "phonenumber": "+254724716028"
+    "phonenumber": "+254723714029"
  }`
 
 POST
@@ -132,7 +132,7 @@ The provider code will be given at the facility The scope can either be 1 : comp
 BODY raw
 
 `{
-    "phonenumber": "+254724716028",
+    "phonenumber": "+254723714029",
     "provider": "1",
     "scope": "1"
  }`
@@ -145,7 +145,7 @@ POST
 BODY raw
 
 `{ 
-    "phonenumber": "+254724716028"
+    "phonenumber": "+254723714029"
  }`
 
 POST
@@ -156,7 +156,7 @@ POST
 BODY raw
 
 `{ 
-    "phonenumber": "+254724716028"
+    "phonenumber": "+254723714029"
  }`
 
 
@@ -168,5 +168,5 @@ POST
 BODY raw
 
 `{ 
-    "phonenumber": "+254724716028"
+    "phonenumber": "+254723714029"
  }`
